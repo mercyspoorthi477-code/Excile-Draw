@@ -11,7 +11,7 @@ let colorPicker = document.getElementById("color-picker");
 let saveBtn = document.getElementById("save");
 let galleryContainer = document.getElementById("gallery-container");
 
-const API = "http://127.0.0.1:5001/api/drawings";
+const API = "https://excile-draw.onrender.com/api/drawings";
 
 canvas.width = 1100;
 canvas.height = 600;
