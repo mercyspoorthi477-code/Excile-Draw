@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 30px 20px;
+    font-family: 'Segoe UI', sans-serif;
+    color: #25243a;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: relative;
+
+    background: linear-gradient(
+        120deg,
+        #e8c6b8,
+        #d9b8c9,
+        #b8c5d8,
+        #c5d5c2
+    );
+}
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 25px;
+     color: #493b75;
+    letter-spacing: 1px;
+}
+
+#canvas {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    height: 600px;
+    margin: 0 auto;
+    background: white;
+    border: 3px solid rgba(255,255,255,0.3);
+    border-radius: 15px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px auto;
+}
+
+button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #30265b;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: #e5dcff;
+}
+
+.gallery {
+    max-width: 1100px;
+    margin: 45px auto;
+    color: #493b75;
+}
+
+.gallery h2 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+#gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.drawing-card {
+    background: white;
+    color: #30265b;
+    padding: 12px;
+    border-radius: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.drawing-card:hover {
+    transform: translateY(-5px);
+}
+
+.drawing-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #f3f0fa;
+}
+
+.drawing-card h3 {
+    margin: 10px 0 3px;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #canvas {
+        height: 450px;
+    }
+}
+.drawing-card button {
+    background: #ff5573;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.drawing-card button:hover {
+    background: #e63759;
+}
+.brush-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 9px;
+    color: #493b75;
+    font-size: 14px;
+}
+
+#brush-size {
+    width: 100px;
+    accent-color: #9b75dc;
+    cursor: pointer;
+}
+
+#brush-value {
+    min-width: 30px;
+    font-weight: bold;
+}
+/* Workspace */
+.workspace {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 18px;
+}
+
+.app-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.logo {
+    font-size: 35px;
+}
+
+.app-header p,
+.board-heading p,
+.gallery-heading p {
+    color: #817894;
+    font-size: 14px;
+}
+
+.board-heading {
+    margin-bottom: 18px;
+    color: #493b75;
+}
+
+.canvas-wrapper {
+    width: 100%;
+    overflow: auto;
+    background: white;
+    border-radius: 15px;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.tool-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tool-label {
+    font-size: 13px;
+    color: #493b75;
+    font-weight: bold;
+}
+
+.tool-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.tool-btn {
+    padding: 10px 15px;
+}
+
+.save-btn {
+    background: #a879e8;
+    color: white;
+}
+
+.save-btn:hover {
+    background: #8959d0;
+}
+
+.gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.gallery-heading p {
+    margin-top: 5px;
+}
+
+.gallery-icon {
+    font-size: 28px;
+}
+
+footer {
+    text-align: center;
+    color: #817894;
+    padding: 25px;
+    font-size: 13px;
+}

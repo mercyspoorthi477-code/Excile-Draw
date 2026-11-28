@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExceliDraw - Creative Drawing Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="app-header">
+            <!-- <div class="logo">🎨</div> -->
+            <div>
+                <h1>🎨 ExceliDraw</h1>
+            </div>
+        </header>
+
+        <main class="workspace">
+            <div class="board-heading">
+                <div>
+                    <h2>Draw here</h2>
+                </div>
+            </div>
+
+            <div class="canvas-wrapper">
+                <canvas id="canvas"></canvas>
+            </div>
+
+            <div class="toolbar">
+
+                <div class="tool-group">
+                    <span class="tool-label">Actions</span>
+                    <div class="tool-buttons">
+                        <button id="undo" class="tool-btn">↶ Undo</button>
+                        <button id="redo" class="tool-btn">↷ Redo</button>
+                        <button id="clear" class="tool-btn clear-btn">✕ Clear</button>
+                    </div>
+                </div>
+
+                <div class="tool-group">
+                    <span class="tool-label">Choose colour</span>
+                    <div class="colors">
+                        <div id="red" class="color" style="background:#ff5470;" title="Red"></div>
+                        <div id="blue" class="color" style="background:#5595ff;" title="Blue"></div>
+                        <div id="green" class="color" style="background:#39bd91;" title="Green"></div>
+                        <input type="color" id="color-picker" title="Custom colour">
+                    </div>
+
+                    <div class="brush-control">
+    <label for="brush-size">Brush Size:</label>
+    <input type="range" id="brush-size" min="1" max="30" value="3">
+    <span id="brush-value">3px</span>
+</div>
+                </div>
+
+                <button id="save" class="save-btn">Save Drawing</button>
+
+            </div>
+
+        </main>
+
+        <section class="gallery">
+            <div class="gallery-heading">
+                <div>
+                    <h2>Saved Images</h2>
+                </div>
+            </div>
+
+            <div id="gallery-container"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
