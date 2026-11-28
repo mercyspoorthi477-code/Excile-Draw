@@ -10,9 +10,7 @@ let redoBtn = document.getElementById("redo");
 let colorPicker = document.getElementById("color-picker");
 let saveBtn = document.getElementById("save");
 let galleryContainer = document.getElementById("gallery-container");
-
-const API = "https://excile-draw.onrender.com/api/drawings";
-
+const API = "https://excile-draw-production.up.railway.app/api/drawings";
 canvas.width = 1100;
 canvas.height = 600;
 canvas.style.touchAction = "none";
